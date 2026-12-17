@@ -18,25 +18,9 @@ This repository holds the code for a short machine learning project that trains 
 ```
 .
 ├── README.md                                   # this file
-├── LICENSE                                     # MIT
-├── requirements.txt                            # Python dependencies
-├── 25021044_chatgpt_code.ipynb                 # notebook developed with ChatGPT
-├── 25021044_claude_code.ipynb                  # notebook developed with Claude
-├── 25021044_report.docx                        # the written report (6 pages, 12pt Arial)
-├── data/
-│   └── MLNN_assignment_data_2026A.xlsx         # the dataset (loaded by both notebooks)
-├── figures/                                    # PNG copies of every figure in the report
-│   ├── figure_1_class_balance.png
-│   ├── figure_2_feature_distributions.png
-│   ├── figure_3_correlation_matrix.png
-│   ├── figure_4_confusion_matrices.png
-│   ├── figure_5_rf_learning.png
-│   ├── figure_6_xgb_loss.png
-│   └── figure_7_feature_importance.png
-├── genai_chats/                                # PDFs of the ChatGPT & Claude sessions
-│   ├── chatgpt_session.pdf
-│   └── claude_session.pdf
-└── .gitignore
+├── 25021044.ipynb                 # notebook developed with ChatGPT
+├── 25021044.ipynb                  # notebook developed with Claude
+
 ```
 
 ## Run in Google Colab
